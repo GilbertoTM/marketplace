@@ -1,0 +1,17 @@
+{
+	"github.copilot.enable": {
+		"*": true
+	},
+	"github.copilot.advanced": {
+		"length": 500,
+		"temperature": 0.1
+	},
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"editor.tabSize": 4,
+	"typescript.preferences.indentStyle": "tab",
+	"javascript.preferences.indentStyle": "tab",
+	"files.associations": {
+		"*.copilot-instructions": "markdown"
+	}
+}
