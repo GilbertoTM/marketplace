@@ -221,21 +221,24 @@ const createStyles = (isDark: boolean) =>
     },
     categoriesContainer: {
       paddingHorizontal: 20,
-      paddingVertical: 16,
+      paddingVertical: 7,
+      height: 50,
+      flexGrow: 0,
     },
     categoryChip: {
       backgroundColor: isDark ? '#1E293B' : '#F1F5F9',
-      paddingHorizontal: 16,
-      paddingVertical: 8,
-      borderRadius: 20,
-      marginRight: 12,
+      paddingHorizontal: 12,
+      paddingVertical: 6,
+      borderRadius: 16,
+      marginRight: 8,
+      alignSelf: 'flex-start',
     },
     categoryChipActive: {
       backgroundColor: isDark ? '#4ADE80' : '#22C55E',
     },
     categoryText: {
-      fontSize: 14,
-      fontWeight: '600',
+      fontSize: 13,
+      fontWeight: '500',
       color: isDark ? '#94A3B8' : '#64748B',
     },
     categoryTextActive: {
